@@ -1,0 +1,48 @@
+.scroll-wrapper {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.top-banner {
+  background-color: #007bff;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.top-banner h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.top-banner button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: white;
+  color: #007bff;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.top-banner button:hover {
+  background-color: #f0f0f0;
+}
+
+.filler-content {
+  padding: 40px 20px;
+  background-color: #f6f6f6;
+  color: #333;
+}
+
+.target-section {
+  padding: 60px 20px;
+  background-color: #e9ffe9;
+  border-top: 2px solid #28a745;
+  text-align: center;
+}
+
+.target-section h2 {
+  font-size: 24px;
+  color: #28a745;
+}

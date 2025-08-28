@@ -1,0 +1,30 @@
+.quote-container {
+  border: 1px solid #ccc;
+  padding: 24px;
+  text-align: center;
+  width: 400px;
+  margin: 40px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  background-color: #fff;
+}
+
+.quote {
+  font-style: italic;
+  color: #555;
+  margin: 20px 0;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
